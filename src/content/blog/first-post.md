@@ -1,7 +1,7 @@
 ---
-title: 'First post'
-description: 'Lorem ipsum dolor sit amet'
-pubDate: 'Jul 08 2022'
+title: 'Van ziekenhuis naar huis'
+description: 'Lorem ipsum dolor sit ametVan ziekenhuis naar huis'
+pubDate: 'Nov 13 2026'
 heroImage: '../../assets/blog-placeholder-3.jpg'
 ---
 
