@@ -1,16 +1,29 @@
 ---
-title: 'Second post'
-description: 'Lorem ipsum dolor sit amet'
-pubDate: 'Jul 15 2022'
+title: 'Van jarenlang doorrennen tot verplichtte rust'
+description: 'Van jarenlang doorrennen tot verplichtte rust'
+pubDate: 'Dec 7 2026'
 heroImage: '../../assets/blog-placeholder-4.jpg'
 ---
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Vitae ultricies leo integer malesuada nunc vel risus commodo viverra. Adipiscing enim eu turpis egestas pretium. Euismod elementum nisi quis eleifend quam adipiscing. In hac habitasse platea dictumst vestibulum. Sagittis purus sit amet volutpat. Netus et malesuada fames ac turpis egestas. Eget magna fermentum iaculis eu non diam phasellus vestibulum lorem. Varius sit amet mattis vulputate enim. Habitasse platea dictumst quisque sagittis. Integer quis auctor elit sed vulputate mi. Dictumst quisque sagittis purus sit amet.
+woningbrand, samenwonen, veel baanwisselingen, vaak verhuizen.
+Allemaal gebeurtenissen die onrust geven, en inmddels weet ik opsparen van onrust is niet goed voor je.
 
-Morbi tristique senectus et netus. Id semper risus in hendrerit gravida rutrum quisque non tellus. Habitasse platea dictumst quisque sagittis purus sit amet. Tellus molestie nunc non blandit massa. Cursus vitae congue mauris rhoncus. Accumsan tortor posuere ac ut. Fringilla urna porttitor rhoncus dolor. Elit ullamcorper dignissim cras tincidunt lobortis. In cursus turpis massa tincidunt dui ut ornare lectus. Integer feugiat scelerisque varius morbi enim nunc. Bibendum neque egestas congue quisque egestas diam. Cras ornare arcu dui vivamus arcu felis bibendum. Dignissim suspendisse in est ante in nibh mauris. Sed tempus urna et pharetra pharetra massa massa ultricies mi.
+Eigenlijk ging het bij mij al mis in 2011, mijn eerste studieperiode met 2 bijbaantjes erbij en selectie voetbal in mijn vrije tijd. Ergens had mijn hoofd blijkbaart het idee gekregen dat het wel haalbaar zou zijn om een fulltime studie te combineren met een dubbele krantenwijk in de ochtend en gemiddeld 3 avonden vakkenvullen in de supermarkt.
 
-Mollis nunc sed id semper risus in. Convallis a cras semper auctor neque. Diam sit amet nisl suscipit. Lacus viverra vitae congue eu consequat ac felis donec. Egestas integer eget aliquet nibh praesent tristique magna sit amet. Eget magna fermentum iaculis eu non diam. In vitae turpis massa sed elementum. Tristique et egestas quis ipsum suspendisse ultrices. Eget lorem dolor sed viverra ipsum. Vel turpis nunc eget lorem dolor sed viverra. Posuere ac ut consequat semper viverra nam. Laoreet suspendisse interdum consectetur libero id faucibus. Diam phasellus vestibulum lorem sed risus ultricies tristique. Rhoncus dolor purus non enim praesent elementum facilisis. Ultrices tincidunt arcu non sodales neque. Tempus egestas sed sed risus pretium quam vulputate. Viverra suspendisse potenti nullam ac tortor vitae purus faucibus ornare. Fringilla urna porttitor rhoncus dolor purus non. Amet dictum sit amet justo donec enim.
+Dat bleek geen goede keuze, ik kreeg last van grote onrust en een psychose waardoro mijn levcen ontregeld was.
+een tijdje leek het goed te gaan, mijn 2e studie poging lang vol gehouden, mooie baantjes in de ict gehad, het leek stabiel.
 
-Mattis ullamcorper velit sed ullamcorper morbi tincidunt. Tortor posuere ac ut consequat semper viverra. Tellus mauris a diam maecenas sed enim ut sem viverra. Venenatis urna cursus eget nunc scelerisque viverra mauris in. Arcu ac tortor dignissim convallis aenean et tortor at. Curabitur gravida arcu ac tortor dignissim convallis aenean et tortor. Egestas tellus rutrum tellus pellentesque eu. Fusce ut placerat orci nulla pellentesque dignissim enim sit amet. Ut enim blandit volutpat maecenas volutpat blandit aliquam etiam. Id donec ultrices tincidunt arcu. Id cursus metus aliquam eleifend mi.
+Tot destijds ik voor wat ik toen zag als mooie liefde naar de randstad verhuisde. Achteraf blijkt dat ene ongelukkige zet geweest. Niet alleen omdat mijn studie afbrandde ook mijn relatie was niet fijn. in diezelfde periode heb in door situaties thuis veel werk wisselingen gehad en was eigenlijk mijn leven niet meer stabiel en op orde.
 
-Tempus quam pellentesque nec nam aliquam sem. Risus at ultrices mi tempus imperdiet. Id porta nibh venenatis cras sed felis eget velit. Ipsum a arcu cursus vitae. Facilisis magna etiam tempor orci eu lobortis elementum. Tincidunt dui ut ornare lectus sit. Quisque non tellus orci ac. Blandit libero volutpat sed cras. Nec tincidunt praesent semper feugiat nibh sed pulvinar proin gravida. Egestas integer eget aliquet nibh praesent tristique magna.
+Toen mijn relatie uitging, ben ik vrij snel doorgegaan. met een anti kraak woning en fulltime werk ben ik vol in het nieuwe leven gestort. misschien iets te snel en vol erin gegaan.
+
+Nog geen jaar nadat ik een mooie woning in Lent kreeg ben ik weer ingestort. wederom door vergelijkbare aanleiding. te lange periode achter mekaar met te veel hooi op mijn vork en te weinig rust.
+
+In september volgde een nieuwe ziekenhuis opname, wederom veel mentale onrust en een nieuwe psychose was een feit.
+Inmiddels is duidelijk dat ik meer hulp nodig heb bij het zoeken naar en het vasthouden van de juiste balans tussen werk en rust.
+
+Ook wete ik inmiddels dat ik moet leren en accepteren dat mijn grens niet hetzelfde is als bij velen. fulltime werken en veel verantwoordelijkheden zijn voor mij niet verstandig. Dat kan mijn mentale brein niet lang volhouden.
+
+Waarschijnlijk is het beste voor mij om 24 uur per week te gaan werken zodat ik voldoende tijd over houdt voor ontspanning, herstel en rust. 
+
+want een derde psychose is voor mij niet fijn, maar ook voor een werkgever is dit een lastige situatie.
